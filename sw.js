@@ -1,4 +1,4 @@
-const CACHE="genai-study-v7-20261025";
+const CACHE="genai-study-v8-20261128";
 const ASSETS=["./manifest.json"];
 self.addEventListener("install", event => {
   self.skipWaiting();
